@@ -1,0 +1,111 @@
+body{
+    background: linear-gradient(purple, black) no-repeat;
+    background-size: cover;
+    height: 100vh;
+}
+
+main{
+    display: grid;
+    grid-template-columns: repeat(2 , 1fr);
+}
+
+header p{
+    text-align: center;
+    font-size: 8pt;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    position: fixed;
+    top: 0px;
+    right: 50%;
+}
+
+.bienvenue{
+    color:  white;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 24pt;
+    letter-spacing: 3px;
+} 
+.harena{
+    color: pink;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 28pt;
+}
+.Beauty{
+    font-family: sans-serif;
+    color: white;
+    letter-spacing: 5px;
+    font-size: 23pt;
+}
+
+.slogant{
+    font-style: italic;
+    color: white;
+    position: relative;
+    top: 30px;
+    min-width: 25vw;
+    max-width: 30vw;
+
+}
+
+button{
+    width: 100px;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    color: blueviolet;
+    font-weight: bold;
+    font-size: 12pt;
+    position: relative;
+    top: 100px;
+    left : 0px;
+    transition: 0.3s;
+}
+button:hover{
+    color: white;
+    background-color: blue;
+    box-shadow: 0px 0px 1px 1px pink; 
+}
+.texte{
+    position:relative ;
+    top : 100px;
+    left: 30px;
+}
+.images{
+    display: grid;
+    grid-template-columns: 200px 200px;
+    grid-column-gap: 30px;
+    grid-row-gap: 50px;
+    position: relative;
+    top: 20vh;
+    left: 50px;
+}
+.images div{
+    width: 200px;
+    height: 200px;
+    /* border: solid 2px red; */
+    border-radius: 10px;
+}
+ .div1{
+    background-image: url(./Sary/image1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+ }
+  .div2{
+    background-image: url(./Sary/image2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+ } .div3{
+    background-image: url(./Sary/image3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+ } .div4{
+    background-image: url(./Sary/image4.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+ }
